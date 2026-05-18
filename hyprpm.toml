@@ -1,0 +1,14 @@
+[repository]
+name = "renderrect-blur-fix"
+authors = ["giacomozama"]
+commit_pins = [
+    ["39d7e209c79d451efab1b21151d5938289da838d", "3aa21f2e0ca72412f1b434c3126f8f1fec3c716c"]  # 0.55.0
+]
+
+[renderrect-blur-fix]
+description = "A plugin to fix renderRect blur not being rounded"
+authors = ["giacomozama"]
+output = "renderrect-blur-fix/renderrect-blur-fix.so"
+build = [
+    "make -C renderrect-blur-fix all",
+]
