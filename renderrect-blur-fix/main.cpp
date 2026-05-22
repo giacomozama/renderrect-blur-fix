@@ -99,7 +99,7 @@ APICALL EXPORT PLUGIN_DESCRIPTION_INFO PLUGIN_INIT(HANDLE handle) {
         throw std::runtime_error("[renderrect-blur-fix] Hooks failed");
     }
 
-    return {"renderrect-blur-fix", "A plugin to fix renderRect blur rounding", "Vaxry", "1.2"};
+    return {"renderrect-blur-fix", "A plugin to fix renderRect blur rounding", "giacomozama", "1.0"};
 }
 
 APICALL EXPORT void PLUGIN_EXIT() {}
