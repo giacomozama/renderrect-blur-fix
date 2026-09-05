@@ -2,7 +2,8 @@
 name = "renderrect-blur-fix"
 authors = ["giacomozama"]
 commit_pins = [
-    ["39d7e209c79d451efab1b21151d5938289da838d", "41d9d99418b6f4871f60c6e2e1d9ccd2bdeae6c6"]  # 0.55.2
+    ["39d7e209c79d451efab1b21151d5938289da838d", "41d9d99418b6f4871f60c6e2e1d9ccd2bdeae6c6"],  # 0.55.2
+    ["efb50993780079460b0cbed1363e2166a2de1d9f", "3b5bdeb5c5e16ae5bb5dbafb4212c7d7f348eb3d"],  # 0.56.2
 ]
 
 [renderrect-blur-fix]
