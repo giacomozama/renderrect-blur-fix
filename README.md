@@ -1,3 +1,5 @@
+# As of Hyprland 0.57.0, THIS PLUGIN IS NO LONGER NEEDED AND DOESN'T WORK
+
 ## renderrect-blur-fix
 
 Hyprland plugin to fix renderRect blur not being rounded.
